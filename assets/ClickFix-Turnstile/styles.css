@@ -32,17 +32,9 @@ body {
 .logo-container {
   display: flex;
   align-items: center;
-}
-
-.logo-img {
-  height: 2rem;
-  margin-right: 0.5rem;
-}
-
-.domain-title {
-  font-size: 2.5rem;
-  font-weight: 500;
-  line-height: 3.75rem;
+  justify-content: flex-start;
+  width: 100%;
+  margin-bottom: 1rem;
 }
 
 .text-container {
@@ -197,9 +189,9 @@ body {
   margin-left: auto;
 }
 
-.legal-links img {
-  width: 67px;
-  height: 23px;
+.legal-links i {
+  display: block;
+  font-size: 14px;
   margin-bottom: 5px;
 }
 
@@ -373,19 +365,17 @@ body {
 }
 
 
-/* Cloudflare official logo assets */
-.cloudflare-logos {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 8px;
-}
-.cloudflare-logos .cloudflare-logo {
+/* Cloudflare logo, sized and left aligned */
+.cloudflare-logo {
   display: block;
-  width: auto;
-  height: 18px;
-  max-width: 100px;
-  object-fit: contain;
+  width: clamp(104px, 9vw, 128px);
+  height: auto;
+}
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.footer-brand .cloudflare-logo {
+  width: 82px;
 }
